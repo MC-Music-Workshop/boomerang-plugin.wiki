@@ -1,0 +1,1 @@
+This is a state-machine representation of the Boomerang's states.
